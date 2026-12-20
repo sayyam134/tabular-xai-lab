@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "train_rows": 2700,
+  "test_rows": 900,
+  "epochs": 25,
+  "repeats": 12,
+  "baseline_auc": {
+    "random_forest": 0.9495338064849606,
+    "pytorch_mlp": 0.9717003638098647
+  },
+  "test_signal_proxy_correlation": 0.9822178787536645
+}

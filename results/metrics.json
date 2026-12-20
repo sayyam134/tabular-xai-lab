@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "samples": 3600,
+  "train_rows": 2700,
+  "test_rows": 900,
+  "epochs": 25,
+  "shuffle_repeats": 12,
+  "example_index": 0,
+  "example_label": 1,
+  "device": "cpu",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "torch": "2.8.0+cpu",
+    "sklearn": "1.8.0"
+  },
+  "metrics": {
+    "random_forest": {
+      "roc_auc": 0.9495338064849606,
+      "accuracy": 0.8733333333333333,
+      "f1": 0.8592592592592593
+    },
+    "pytorch_mlp": {
+      "roc_auc": 0.9717003638098647,
+      "accuracy": 0.9066666666666666,
+      "f1": 0.8987951807228916
+    }
+  }
+}
