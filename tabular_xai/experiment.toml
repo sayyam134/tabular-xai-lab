@@ -1,0 +1,13 @@
+[quick]
+seeds = [42,17]
+samples = 400
+epochs = 2
+repeats = 2
+count = 8
+
+[full]
+seeds = [17,42,73,101,202]
+samples = 3600
+epochs = 25
+repeats = 12
+count = 100

@@ -1,8 +1,13 @@
 numpy==2.3.5
 scikit-learn==1.8.0
 torch==2.8.0
-
 fastapi==0.115.12
 pydantic==2.11.5
 uvicorn==0.34.3
 httpx==0.28.1
+shap==0.50.0
+matplotlib==3.10.8
+pandas==2.3.3
+streamlit==1.52.2
+plotly==6.5.0
+skops==0.13.0

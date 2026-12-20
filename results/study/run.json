@@ -1,0 +1,52 @@
+{
+  "started": "2026-12-20T02:50:41.992433+00:00",
+  "action": "experiment",
+  "mode": "full",
+  "environment": {
+    "schema": 1,
+    "config": {
+      "seed": 42,
+      "data_seed": 42,
+      "samples": 3600,
+      "epochs": 25
+    },
+    "features": [
+      "signal_a",
+      "signal_b",
+      "signal_c",
+      "proxy_a",
+      "noise_a",
+      "noise_b"
+    ],
+    "python": "3.12.16",
+    "platform": "Darwin arm64",
+    "device": "cpu",
+    "versions": {
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "pandas": "2.3.3",
+      "torch": "2.8.0",
+      "scikit-learn": "1.8.0",
+      "shap": "0.50.0",
+      "skops": "0.13.0",
+      "matplotlib": "3.10.8",
+      "fastapi": "0.115.12",
+      "streamlit": "1.52.2",
+      "plotly": "6.5.0"
+    }
+  },
+  "parameters": {
+    "seeds": [
+      17,
+      42,
+      73,
+      101,
+      202
+    ],
+    "samples": 3600,
+    "epochs": 25,
+    "repeats": 12,
+    "count": 100
+  },
+  "finished": "2026-12-20T02:51:43.887104+00:00"
+}

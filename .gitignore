@@ -3,3 +3,11 @@ __pycache__/
 *.pyc
 .DS_Store
 runs/
+
+artifacts/
+*.egg-info/
+build/
+.coverage*
+.pytest_cache/
+.ruff_cache/
+.env312/

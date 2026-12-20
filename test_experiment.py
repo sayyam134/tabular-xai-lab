@@ -37,9 +37,23 @@ class LabTests(unittest.TestCase):
 
     def test_cli_generates_all_outputs(self):
         with tempfile.TemporaryDirectory() as folder:
-            subprocess.run([sys.executable, str(Path(lab.__file__)), "--samples", "400",
-                            "--epochs", "2", "--repeats", "2", "--out", folder],
-                           check=True, capture_output=True, text=True)
+            subprocess.run(
+                [
+                    sys.executable,
+                    str(Path(lab.__file__)),
+                    "--samples",
+                    "400",
+                    "--epochs",
+                    "2",
+                    "--repeats",
+                    "2",
+                    "--out",
+                    folder,
+                ],
+                check=True,
+                capture_output=True,
+                text=True,
+            )
             out = Path(folder)
             data = json.loads((out / "metrics.json").read_text())
             self.assertEqual(data["test_rows"], 100)

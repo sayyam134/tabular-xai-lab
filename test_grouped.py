@@ -20,14 +20,16 @@ class GroupedTests(unittest.TestCase):
         x = np.zeros((len(s), 6))
         x[:, 0] = x[:, 3] = s
         baseline, detail, summary = compare(
-            {"toy": lambda x: np.maximum(x[:, 0], x[:, 3])}, x, s, 42, 12)
+            {"toy": lambda x: np.maximum(x[:, 0], x[:, 3])}, x, s, 42, 12
+        )
         values = {row["group"]: row["mean_auc_drop"] for row in summary}
         self.assertEqual(baseline["toy"], 1.0)
         self.assertEqual(len(detail), 48)
         self.assertEqual(values["noise_a"], 0)
         self.assertGreater(values["signal_a+proxy_a"], values["signal_a"])
-        self.assertAlmostEqual(values["joint_minus_signal_alone"],
-                               values["signal_a+proxy_a"] - values["signal_a"])
+        self.assertAlmostEqual(
+            values["joint_minus_signal_alone"], values["signal_a+proxy_a"] - values["signal_a"]
+        )
 
 
 if __name__ == "__main__":
